@@ -1,0 +1,23 @@
+# Table Mappings Configuration File
+# 
+# This file maps SQL table names to Scala/PySpark DataFrame variable references.
+# Customize this file with your actual table mappings.
+#
+# Format:
+#   mappings:
+#     <sql_table_name>: "<dataframe_variable_name>"
+#
+# Example:
+#   mappings:
+#     customers: "customerDF"
+#     orders: "orderDF"
+
+version: "1.0"
+
+mappings:
+  # Add your table mappings here
+  # SQL table name -> DataFrame reference
+  customers: "customerDF"
+  orders: "orderDF"
+  products: "productDF"
+  order_items: "orderItemDF"

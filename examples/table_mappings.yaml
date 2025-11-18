@@ -1,0 +1,8 @@
+version: "1.0"
+
+mappings:
+  # SQL table name -> DataFrame reference
+  customers: "customerDF"
+  orders: "orderDF"
+  products: "productDF"
+  order_items: "orderItemDF"
